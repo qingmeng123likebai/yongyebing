@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>永夜冰</title>
+</head>
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background-color: #f1f1f1;
+  }
+
+  /* 
+  * {
+    border: 1px solid black;
+  } */
+
+  .flex {
+    display: flex;
+  }
+
+  .bs {
+    background-color: #ffffff;
+  }
+
+  .flex1 {
+    flex: 1;
+  }
+
+  .column {
+    flex-direction: column;
+  }
+
+  .mgt8 {
+    margin-top: 8px;
+  }
+
+  .mgl8 {
+    margin-left: 8px;
+  }
+
+  .mgr8 {
+    margin-right: 8px;
+  }
+
+  .yinying {
+    box-shadow: rgb(0 0 0 / 20%) 0px 2px 1px -1px,
+      rgb(0 0 0 / 14%) 0px 1px 1px 0px, rgb(0 0 0 / 12%) 0px 1px 3px 0px;
+  }
+
+  .daohang {
+    padding: 10px 20px;
+    border-bottom: 1px solid rgb(190, 190, 190);
+    font-size: 14px;
+    color: #666
+  }
+
+  @media (max-width: 600px) {
+    .ceBian {
+      display: none;
+    }
+
+    .neiRong {
+      flex-direction: column;
+    }
+  }
+</style>
+
+<body class="flex">
+  <!-- 侧边栏 -->
+  <div style="width:200px; z-index: 2;" class=" ceBian bs yinying">
+    <!-- 头像栏 -->
+    <div style="padding:10px; align-items: center;justify-content: center;border-bottom: 1px solid #aeaeae;"
+      class="flex">
+      <img src="QQ图片20261209083931(1).png" alt="冰夜" width="75px" height="75px">
+      <div style="margin-left: 10px;">永夜冰</div>
+    </div>
+
+    <!-- 导航栏 -->
+    <div class="flex1">
+      <div class="daohang">歌单</div>
+      <div class="daohang">简介(施工ing)</div>
+      <div class="daohang">开发中ing</div>
+    </div>
+  </div>
+  <!-- 主内容区 -->
+  <div style="overflow: auto;" class="flex1 flex column">
+    <!-- 头部栏 -->
+    <div style="height:60px; z-index: 1;text-align: center;" class="bs mgl8 yinying">
+      <p>关注冰夜喵，关注冰夜喵，关注冰夜谢谢喵</p>
+    </div>
+    <!-- 内容区 -->
+    <div class=" neiRong flex1 flex  mgt8 mgl8 yinying zhuanhang">
+      <!-- 歌曲列表 -->
+      <div class="flex flex1">
+        <div style="flex: 2;" class="flex1 bs yinying mgr8">
+          <h2>古风</h2>
+          <p>大鱼</p>
+          <p>芊芊</p>
+          <p>月光</p>
+          <p>悟空</p>
+          <p>赤伶</p>
+          <p>天下</p>
+          <p>破茧</p>
+          <p>凉凉</p>
+          <p>知我</p>
+          <p>偏爱</p>
+          <p>夜奔</p>
+          <p>作罢</p>
+          <p>风月</p>
+          <p>红颜</p>
+          <p>招摇</p>
+          <p>典狱司</p>
+          <p>牵丝戏</p>
+          <p>壁上观</p>
+          <p>寄明月</p>
+          <p>万神纪</p>
+          <p>红昭愿</p>
+          <p>逍遥叹</p>
+          <p>将进酒</p>
+          <p>锦鲤抄</p>
+          <p>青花瓷</p>
+          <p>菊花台</p>
+          <p>水云谣</p>
+          <p>梦回还</p>
+          <p>白石溪</p>
+          <p>何以歌</p>
+          <p>一袖云</p>
+          <p>岸边客</p>
+          <p>沈园外</p>
+          <p>西</p>
+          <p>艳</p>
+        </div>
+        <div style="flex: 2;" class="flex1 bs yinying mgr8">
+          <h2>流行（1）</h2>
+          <p>枫</p>
+          <p>过</p>
+          <p>瞬</p>
+          <p>摆</p>
+          <p>男孩</p>
+          <p>轨迹</p>
+          <p>异类</p>
+          <p>偏爱</p>
+          <p>破茧</p>
+          <p>夜曲</p>
+          <p>曹操</p>
+          <p>爱错</p>
+          <p>当你</p>
+          <p>光棍</p>
+          <p>逆战</p>
+          <p>着魔</p>
+          <p>防空</p>
+          <p>咆哮</p>
+          <p>上瘾</p>
+          <p>烂泥</p>
+          <P>十年</P>
+          <P>稻香</P>
+          <P>童话</P>
+          <P>雨爱</P>
+          <P>喂猪</P>
+          <P>搁浅</P>
+          <P>雨天</P>
+          <P>太空</P>
+          <P>人是</P>
+          <P>御兽</P>
+          <P>失格</P>
+          <P>撒野</P>
+          <P>杀手</P>
+          <P>coco</P>
+          <P>情话</P>
+          <P>般配</P>
+          <P>宝莲</P>
+          <P>红颜</P>
+          <P>狂热</P>
+          <P>包围</P>
+        </div>
+        <div style="flex: 2;" class="flex1 bs yinyiing mgr8">
+          <h2>流行(2)</h2>
+          <P>耗尽</P>
+          <P>过火</P>
+          <P>白月光</P>
+          <P>我管你</P>
+          <P>水星记</P>
+          <P>凄美地</P>
+          <P>茉莉雨</P>
+          <P>龙卷风</P>
+          <P>逆态度</P>
+          <P>小酒窝</P>
+          <P>小精灵</P>
+          <P>将进酒</P>
+          <P>甜蜜蜜</P>
+          <P>七里香</P>
+          <P>鸭梨大</P>
+          <P>坏女孩</P>
+          <P>野心家</P>
+          <P>他不懂</P>
+          <P>有点甜</P>
+          <P>愿与愁</P>
+          <P>山河图</P>
+          <P>空白格</P>
+          <P>海芋恋</P>
+          <P>虹之间</P>
+          <P>凤来坊</P>
+          <P>快乐崇拜</P>
+          <P>我们的歌</P>
+          <P>公主殿下</P>
+          <P>修炼爱情</P>
+          <P>快乐女孩</P>
+          <P>肆意生花</P>
+          <P>明天过后</P>
+          <P>心如止水</P>
+          <P>奢香夫人</P>
+          <p>热恋情节</p>
+          <p>六月的鱼</p>
+          <p>世末歌者</p>
+          <p>胡萝卜须</p>
+          <p>梦的光点</p>
+          <p>超兽武装</p>
+        </div>
+        <div style="flex: 2;" class="flex1 bs yinying mgr8">
+          <h2>流行(3)</h2>
+          <p>危险派对</p>
+          <p>奇迹再现</p>
+          <p>友情提示</p>
+          <p>橘子汽水</p>
+          <p>漠河舞厅</p>
+          <p>爱我别走</p>
+          <p>我还想她</p>
+          <p>我好想你</p>
+          <p>Melody</p>
+          <p>他只是经过</p>
+          <p>一直很安静</p>
+          <p>贝加尔湖畔</p>
+          <p>最长的电影</p>
+          <p>可惜没如果</p>
+          <p>辞九门回忆</p>
+          <p>我的滑板鞋</p>
+          <p>国王与乞丐</p>
+          <p>最炫民族风</p>
+          <p>开心往前飞</p>
+          <p>爱情专属权|千万次想象</p>
+          <p>有一种悲伤</p>
+          <p>消失的黎明</p>
+          <p>爱笑的眼睛</p>
+          <p>荒漠上行走</p>
+          <p>心愿便利贴</p>
+          <p>爱我还是他</p>
+          <p>我的悲伤是水做的</p>
+          <p>只对你有感觉</p>
+          <p>好像爱这个世界</p>
+          <p>好想我回来啊</p>
+          <p>看月亮爬上来</p>
+          <p>月亮代表我的心</p>
+          <p>像晴天像雨天</p>
+          <p>烟火里的尘埃</p>
+          <p>银河静默如秘</p>
+          <p>思念是一种病</p>
+          <p>我不再打扰你了</p>
+          <p>always online</p>
+          <p>One Night In Shanghai</p>
+        </div>
+        <div style="flex: 2;" class="flex1 bs yinying">
+          <h2>日语</h2>
+          <p>踊</p>
+          <p>死神</p>
+          <p>大概</p>
+          <p>求婚</p>
+          <p>群青</p>
+          <p>祭典</p>
+          <p>海月</p>
+          <p>莱拉</p>
+          <p>渡月桥</p>
+          <p>敞开心扉</p>
+          <p>恋爱循环</p>
+          <p>星慧闪耀</p>
+          <p>残酷天使的行动纲领</p>
+          <p>目标是神奇宝贝大师</p>
+          <p>思念夏日离去的你</p>
+          <p>lamb</p>
+          <p>alize</p>
+          <p>lemon</p>
+          <p>Hanabira</p>
+          <p>unravel</p>
+          <p>slow down</p>
+          <p>just friends</p>
+          <p>time after time</p>
+          <p>butterfly</p>
+          <p>Break up!</p>
+          <p>DAN DAN心魅かれてく</p>
+          <p>black bird</p>
+          <p>凭着一颗心</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
